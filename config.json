@@ -1,0 +1,44 @@
+{
+    "platforms": [
+        "twitter",
+        "instagram",
+        "tiktok"
+    ],
+    "twitter": {
+        "keywords": [
+            "tech"
+        ],
+        "max_results_per_keyword": 2000
+    },
+    "instagram": {
+        "targets": [
+            "explore"
+        ],
+        "max_posts": 300
+    },
+    "tiktok": {
+        "targets": [
+            "for_you"
+        ],
+        "max_posts": 300
+    },
+    "filter": {
+        "language": "en",
+        "max_likes": 25,
+        "max_comments": 5,
+        "nsfw_keywords": [
+            "sex",
+            "nude",
+            "porn",
+            "xxx",
+            "onlyfans",
+            "erotic",
+            "fuck",
+            "handjob",
+            "blowjob"
+        ]
+    },
+    "export": {
+        "csv_path": "data/social_links.csv"
+    }
+}

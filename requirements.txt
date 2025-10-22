@@ -1,0 +1,6 @@
+snscrape
+pandas
+playwright
+langdetect
+python-dotenv
+tqdm
